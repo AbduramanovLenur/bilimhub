@@ -1,0 +1,23 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.zip
+.env
+.env.*
+
+# WordPress content (uploads, caches, backups, default themes)
+uploads/
+upgrade/
+upgrade-temp-backup/
+cache/
+backups-dup-pro/
+duplicator-backups/
+themes/twenty*/
+
+# Node
+node_modules/

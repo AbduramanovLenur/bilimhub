@@ -1,0 +1,549 @@
+# Translation of Plugins - Disable Comments &#8211; Remove Comments &amp; Stop Spam [Multi-Site Support] - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Disable Comments &#8211; Remove Comments &amp; Stop Spam [Multi-Site Support] - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-08-19 16:49:55+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Disable Comments &#8211; Remove Comments &amp; Stop Spam [Multi-Site Support] - Stable (latest release)\n"
+
+#: disable-comments.php:3340
+msgid "You do not have sufficient permissions to access this page."
+msgstr "У вас недостаточно прав для доступа к этой странице."
+
+#: disable-comments.php:2895
+msgid "Comments are disabled."
+msgstr "Комментарии отключены."
+
+#: disable-comments.php:6612
+msgid "Comment Status"
+msgstr "Статус комментариев"
+
+#: disable-comments.php:6605 disable-comments.php:6646
+#: disable-comments.php:6650 disable-comments.php:6666
+#: disable-comments.php:6682
+msgid "Disabled"
+msgstr "Отключено"
+
+#: disable-comments.php:6604 disable-comments.php:6646
+#: disable-comments.php:6650 disable-comments.php:6666
+#: disable-comments.php:6681
+msgid "Enabled"
+msgstr "Включить"
+
+#: disable-comments.php:6657
+msgid "Network Active"
+msgstr "Сеть активна"
+
+#: disable-comments.php:6624 disable-comments.php:6632
+#: disable-comments.php:6654 disable-comments.php:6658
+msgid "No"
+msgstr "Нет"
+
+#: disable-comments.php:6624 disable-comments.php:6632
+#: disable-comments.php:6654 disable-comments.php:6658
+msgid "Yes"
+msgstr "Да"
+
+#: disable-comments.php:6619 disable-comments.php:6642
+#: disable-comments.php:6672
+msgid "None"
+msgstr "Отсутствует"
+
+#: views/partials/_delete.php:60
+msgid "This action will permanently delete all comments and comment types from your Posts, Pages, and Custom Post Types. If you have WooCommerce installed, your order notes will also be deleted."
+msgstr "Это действие навсегда удалит все комментарии и типы комментариев из ваших записей, страниц и пользовательских типов записей. Если у вас установлен WooCommerce, ваши заметки о заказе также будут удалены."
+
+#: views/partials/_sites.php:20
+msgid "0 selected"
+msgstr "0 выбрано"
+
+#: views/partials/_sites.php:65
+msgid "20"
+msgstr "20"
+
+#: views/partials/_sites.php:66
+msgid "50"
+msgstr "50"
+
+#: views/partials/_sites.php:67
+msgid "100"
+msgstr "100"
+
+#: views/partials/_sites.php:68
+msgid "200"
+msgstr "200"
+
+#: views/partials/_delete.php:23
+msgid "Delete comments in the following sites:"
+msgstr "Удалить комментарии на следующих сайтах:"
+
+#: views/partials/_disable.php:28
+msgid "Enable Site Wise settings"
+msgstr "Включите настройки Site Wise."
+
+#: views/partials/_disable.php:43
+msgid "Disable comments in the following sites:"
+msgstr "Отключите комментарии на следующих сайтах:"
+
+#: views/partials/_disable.php:400
+msgid "Exclude Disable Comments Settings Based On User Roles"
+msgstr "Исключить Отключить настройки комментариев на основе ролей пользователей"
+
+#: views/partials/_sites.php:38
+msgid "Search by domain name..."
+msgstr "Поиск по доменному имени..."
+
+#: views/partials/_sites.php:50
+msgid "No subsite found"
+msgstr "Дочерний сайт не найден"
+
+#: views/partials/_sites.php:57
+msgid "Show Items:"
+msgstr "Показать элементы:"
+
+#: disable-comments.php:3316 disable-comments.php:6480
+msgid "Logged out users"
+msgstr "Неавторизованным"
+
+#: views/partials/_disable.php:433
+msgid "This will exclude all the above settings for the selected user roles."
+msgstr "Это исключит все вышеуказанные настройки для выбранных ролей пользователей."
+
+#: includes/cli.php:338
+msgid "Enabled Comments via XML-RPC. "
+msgstr "Включены комментарии через XML-RPC. "
+
+#: includes/cli.php:347
+msgid "Enabled Comments via REST API. "
+msgstr "Включены комментарии через REST API. "
+
+#: includes/cli.php:353
+msgid "Disabled Avatar on your entire site. "
+msgstr "Отключен аватар на всем вашем сайте. "
+
+#: includes/cli.php:356
+msgid "Enabled Avatar on your entire site. "
+msgstr "Включен аватар на всем сайте. "
+
+#: views/partials/_disable.php:461 views/partials/_disable.php:516
+msgid "Disable Avatar"
+msgstr "Отключить аватар"
+
+#: views/partials/_disable.php:477
+msgid "Avatar settings:"
+msgstr "Настройки аватара:"
+
+#: views/partials/_disable.php:56
+msgid "All the underneath settings (except Avatar settings) will be applied for these selected sub sites."
+msgstr "Все указанные ниже настройки (кроме настроек аватара) будут применяться для этих выбранных дочерних сайтов."
+
+#: views/partials/_disable.php:468
+msgid "This will change Avatar state from your entire site."
+msgstr "Это изменит состояние аватара на всем вашем сайте."
+
+#: views/partials/_disable.php:503
+msgid "Enable Avatar"
+msgstr "Включить аватар"
+
+#: views/partials/_disable.php:523
+msgid "This will change Avatar state from your entire network. If you want to change the Avatar setting specifically on your subsites by enabling site-wise settings, select \"Don't change\" from here."
+msgstr "Это изменит состояние аватара во всей вашей сети. Если вы хотите изменить настройку аватара конкретно на своих дочерних сайтах, включив настройки для сайта, выберите здесь «Не изменять»."
+
+#: views/partials/_disable.php:490
+msgid "Don't Change"
+msgstr "Не изменять"
+
+#: views/partials/_delete.php:192
+msgid "Spam:"
+msgstr "Спам:"
+
+#: disable-comments.php:6219
+msgid "All spam comments have been deleted."
+msgstr "Все спам-комментарии удалены."
+
+#: views/partials/_delete.php:195
+msgid "Permanently delete all spam comments on your WordPress website"
+msgstr "Навсегда удалить все спам-комментарии на вашем сайте WordPress"
+
+#: views/partials/_delete.php:200
+msgid "This will permanently delete spam comments everywhere on your website."
+msgstr "Это навсегда удалит спам-комментарии на вашем сайте."
+
+#: views/partials/_sites.php:18
+msgid "Select All"
+msgstr "Выбрать все"
+
+#: views/partials/_delete.php:31
+msgid "Select your sub-sites where you want to delete comments."
+msgstr "Выберите свои дочерние сайты, на которых вы хотите удалить комментарии."
+
+#: views/settings.php:30
+msgctxt "Tab Name"
+msgid "Delete Comments"
+msgstr "Удаление комментариев"
+
+#: views/settings.php:20
+msgctxt "Tab Name"
+msgid "Disable Comments"
+msgstr "Отключение комментариев"
+
+#: views/partials/_disable.php:33
+msgid "If you enable Site Wise settings, you need to configure your \"Disable Comments\" settings individually on every website in the network."
+msgstr "Если вы включите настройки Site Wise, вам необходимо настроить параметры «Отключить комментарии» индивидуально на каждом веб-сайте в сети."
+
+#: views/partials/_disable.php:69
+msgid "This site will be controlled by the network admin until you click the \"Save Changes\" button."
+msgstr "Этот сайт будет контролироваться сетевым администратором, пока вы не нажмете кнопку «Сохранить изменения»."
+
+#: views/settings.php:11
+msgid "Version"
+msgstr "Версия"
+
+#: views/partials/_disable.php:25 views/partials/_disable.php:191
+#: views/partials/_disable.php:227 views/partials/_disable.php:293
+#: views/partials/_disable.php:397 views/partials/_disable.php:458
+#: views/partials/_disable.php:547 views/partials/_disable.php:563
+#: views/partials/_settings.php:78 views/partials/_settings.php:396
+msgid "On"
+msgstr "Вкл"
+
+#: views/partials/_delete.php:59 views/partials/_delete.php:129
+#: views/partials/_delete.php:173 views/partials/_delete.php:199
+#: views/partials/_disable.php:97
+msgid "Warning:"
+msgstr "Предупреждения:"
+
+#: views/partials/_delete.php:57
+msgid "Permanently delete all comments on your WordPress website"
+msgstr "Навсегда удалить все комментарии на вашем сайте WordPress"
+
+#: views/partials/_delete.php:148
+msgid "Delete Certain Comment Types:"
+msgstr "Удалить определенные типы комментариев:"
+
+#: views/partials/_sidebar.php:8
+msgid "Read Our Tutorials"
+msgstr "Прочтите наши руководства"
+
+#: views/partials/_sidebar.php:31
+msgid "What Does This Disable Comments Plugin Do"
+msgstr "Что делает этот плагин для отключения комментариев"
+
+#: views/partials/_sidebar.php:54
+msgid "How To Use Disable Comments Plugin With WP-CLI"
+msgstr "Как использовать плагин отключения комментариев с WP-CLI"
+
+#: views/partials/_sidebar.php:77
+msgid "How to Disable Comments on Specific Types Of Posts"
+msgstr "Как отключить комментарии к определенным типам записей"
+
+#: views/partials/_sidebar.php:100
+msgid "Disable Comments For Some Particular Post"
+msgstr "Отключить комментарии для определенной записи"
+
+#: views/partials/_sidebar.php:123
+msgid "Disable Comment For WordPress Media Files"
+msgstr "Отключить комментарии для медиафайлов WordPress"
+
+#: views/partials/_sidebar.php:162
+msgid "Disable Comments For WordPress Pages"
+msgstr "Отключить комментарии для страниц WordPress"
+
+#: views/partials/_disable.php:8
+msgid "Configure the settings below to disable comments globally or on specific types of posts."
+msgstr "Настройте параметры ниже, чтобы отключить комментарии глобально или для определенных типов записей."
+
+#: views/partials/_delete.php:130
+msgid "This will remove existing comment entries for the selected post type(s) in the database and cannot be reverted without a database backup."
+msgstr "Это приведет к удалению существующих записей комментариев для выбранных типов записи в базе данных и не может быть отменено без резервного копирования базы данных."
+
+#: views/partials/_disable.php:93
+msgid "Disable comments globally on your entire website"
+msgstr "Отключить комментарии глобально на всем сайте"
+
+#: views/partials/_disable.php:98
+msgid "This will disable comments from every page and post on your website. Use this setting if you do not want to show comments anywhere."
+msgstr "Это отключит комментарии с каждой страницы и записи на вашем сайте. Используйте этот параметр, если вы не хотите, чтобы где-либо отображались комментарии."
+
+#: views/partials/_disable.php:118
+msgid "On Specific Post Types:"
+msgstr "О конкретных типах записи:"
+
+#: views/partials/_disable.php:171
+msgid "Disabling comments will also disable trackbacks and pingbacks. All comment-related fields will also be hidden from the edit/quick-edit screens of the affected posts. These settings cannot be overridden for individual posts. Comments will be visible on all other post types."
+msgstr "Отключение комментариев также отключит обратные ссылки и уведомления. Все поля, связанные с комментариями, также будут скрыты на экранах редактирования/быстрого редактирования затронутых записей. Эти настройки нельзя переопределить для отдельных записей. Комментарии будут видны во всех других типах записи."
+
+#: views/partials/_disable.php:530
+msgid "Disable Comments With API"
+msgstr "Отключить комментарии с помощью API"
+
+#: views/partials/_disable.php:533
+msgid "You can disable comments made on your website using WordPress specifications."
+msgstr "Вы можете отключить комментарии, оставленные на вашем сайте, используя спецификации WordPress."
+
+#: views/partials/_disable.php:26 views/partials/_disable.php:192
+#: views/partials/_disable.php:228 views/partials/_disable.php:294
+#: views/partials/_disable.php:398 views/partials/_disable.php:459
+#: views/partials/_disable.php:548 views/partials/_disable.php:564
+#: views/partials/_settings.php:79 views/partials/_settings.php:397
+msgid "Off"
+msgstr "Откл"
+
+#: views/partials/_disable.php:550
+msgid "Disable Comments via XML-RPC"
+msgstr "Отключить комментарии через XML-RPC"
+
+#: views/partials/_disable.php:566
+msgid "Disable Comments via REST API"
+msgstr "Отключить комментарии через REST API"
+
+#: views/partials/_disable.php:579
+msgid "Turning on these settings will disable any comments made on your website via XML-RPC or REST API specifications."
+msgstr "Включение этих настроек отключит любые комментарии, оставленные на вашем веб-сайте с помощью спецификаций XML-RPC или REST API."
+
+#: views/partials/_menu.php:8
+msgid "About Us"
+msgstr "О нас"
+
+#: views/partials/_menu.php:9
+msgid "All Plugins"
+msgstr "Все плагины"
+
+#: disable-comments.php:4783
+msgid "Saved"
+msgstr "Сохранено"
+
+#: views/partials/_menu.php:18
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+#: includes/class-plugin-usage-tracker.php:441
+msgid "We can't detect any plugin information. This is most probably because you have not included the code in the plugin main file."
+msgstr "Мы не можем обнаружить информацию о плагине. Скорее всего, это потому, что вы не включили код в основной файл плагина."
+
+#: includes/class-plugin-usage-tracker.php:756
+msgid "What we collect."
+msgstr "Что собираем."
+
+#: includes/class-plugin-usage-tracker.php:757
+msgid "Sure, I'd like to help"
+msgstr "Конечно, я хочу помочь"
+
+#: includes/class-plugin-usage-tracker.php:862
+msgid "Sorry to see you go"
+msgstr "Жаль, что Вы уходите"
+
+#: includes/class-plugin-usage-tracker.php:863
+msgid "Before you deactivate the plugin, would you quickly give us your reason for doing so?"
+msgstr "Перед тем, как отключить плагин, не могли бы вы коротко указать причину?"
+
+#: includes/class-plugin-usage-tracker.php:866
+msgid "I no longer need the plugin"
+msgstr "Плагин мне больше не нужен"
+
+#: includes/class-plugin-usage-tracker.php:868
+msgid "I found a better plugin"
+msgstr "Я нашёл(а) плагин лучше"
+
+#: includes/class-plugin-usage-tracker.php:869
+msgid "Please share which plugin"
+msgstr "Пожалуйста, поделитесь какой плагин"
+
+#: includes/class-plugin-usage-tracker.php:871
+msgid "I couldn't get the plugin to work"
+msgstr "Я не смог работать с плагином"
+
+#: includes/class-plugin-usage-tracker.php:872
+msgid "It's a temporary deactivation"
+msgstr "Это временная деактивация"
+
+#: includes/class-plugin-usage-tracker.php:875
+msgid "Please share the reason"
+msgstr "Пожалуйста, поделитесь причиной"
+
+#: includes/class-plugin-usage-tracker.php:954
+msgid "Submitting form"
+msgstr "Форма отправки"
+
+#: includes/class-plugin-usage-tracker.php:1013
+msgid "Submit and Deactivate"
+msgstr "Отправить и Деактивировать"
+
+#: includes/class-plugin-usage-tracker.php:1013
+msgid "Just Deactivate"
+msgstr "Просто деактивировать"
+
+#: views/partials/_menu.php:10
+msgid "Support Forum"
+msgstr "Форум поддержки"
+
+#: views/partials/_menu.php:11
+msgid "Docs"
+msgstr "Документация"
+
+#: views/partials/_menu.php:17
+msgid "Terms Of Service"
+msgstr "Условия использования"
+
+#: views/partials/_delete.php:30 views/partials/_delete.php:37
+#: views/partials/_disable.php:32 views/partials/_disable.php:54
+#: views/partials/_disable.php:67 views/partials/_disable.php:170
+#: views/partials/_disable.php:264 views/partials/_disable.php:330
+#: views/partials/_disable.php:432 views/partials/_disable.php:467
+#: views/partials/_disable.php:522 views/partials/_settings.php:240
+msgid "Note:"
+msgstr "Заметка:"
+
+#: disable-comments.php:332
+msgid "Want to help make Disable Comments even better?"
+msgstr "Хотите помочь сделать Disable Comments еще лучше?"
+
+#: includes/cli.php:303
+msgid "Comments is disabled everywhere. "
+msgstr "Комментарии отключены везде. "
+
+#. translators: %s: post types to be disabled
+#: includes/cli.php:309 includes/cli.php:313
+msgid "Comments disabled for %s. "
+msgstr "Комментарии отключены для %s. "
+
+#. translators: %s: post types to be enabled
+#: includes/cli.php:318
+msgid "Comments enabled for %s. "
+msgstr "Комментарии включены для %s. "
+
+#. translators: %s: post types to be disabled in network
+#: includes/cli.php:329
+msgid "Custom post types: %s. "
+msgstr "Пользовательские типы записей: %s. "
+
+#: includes/cli.php:335
+msgid "Disable Comments via XML-RPC. "
+msgstr "Отключить комментарии через XML-RPC. "
+
+#: includes/cli.php:344
+msgid "Disable Comments via REST API. "
+msgstr "Отключить комментарии через REST API. "
+
+#: includes/class-plugin-usage-tracker.php:758
+msgid "No Thanks."
+msgstr "Нет, спасибо."
+
+#: views/partials/_delete.php:38
+msgid "These settings will permanently delete comments for your entire website, or for specific posts and comment types."
+msgstr "Эти настройки навсегда удалят комментарии для всего вашего веб-сайта или для определенных записей и типов комментариев."
+
+#: includes/class-plugin-usage-tracker.php:874
+msgid "Other"
+msgstr "Другой"
+
+#: disable-comments.php:3285
+msgid "Default (no type)"
+msgstr "По умолчанию (без типа)"
+
+#: views/partials/_delete.php:174
+msgid "Deleting comments by comment type will remove existing comment entries of the selected comment type(s) in the database and cannot be reverted without a database backup."
+msgstr "Удаление комментариев по типу комментария приведет к удалению существующих записей комментариев выбранного типа комментариев в базе данных и не может быть восстановлено без резервного копирования базы данных."
+
+#. Description of the plugin
+#: disable-comments.php
+msgid "Allows administrators to globally disable comments on their site. Comments can be disabled according to post type. You could bulk delete comments using Tools."
+msgstr "Позволяет администраторам глобально отключать комментарии на своем сайте. Комментарии могут быть отключены в зависимости от типа записи. Вы можете массово удалять комментарии с помощью инструментов."
+
+#: disable-comments.php:3210
+msgctxt "settings menu title"
+msgid "Disable Comments"
+msgstr "Отключение комментариев"
+
+#: views/partials/_delete.php:114 views/partials/_disable.php:155
+msgid "Custom post types:"
+msgstr "Произвольные типы записей:"
+
+#: disable-comments.php:3219 views/partials/_delete.php:14
+#: views/partials/_delete.php:258
+#: assets/js/disable-comments-settings-scripts.js:529
+msgid "Delete Comments"
+msgstr "Удалить комментарии"
+
+#: disable-comments.php:3202
+msgid "Tools"
+msgstr "Инструменты"
+
+#. Plugin URI of the plugin
+#: disable-comments.php
+msgid "https://wordpress.org/plugins/disable-comments/"
+msgstr "https://wordpress.org/plugins/disable-comments/"
+
+#: views/partials/_disable.php:589 views/partials/_settings.php:434
+msgid "Save Changes"
+msgstr "Сохранить изменения"
+
+#: views/partials/_delete.php:110 views/partials/_disable.php:150
+msgid "Only the built-in post types appear above. If you want to disable comments on other custom post types on the entire network, you can supply a comma-separated list of post types below (use the slug that identifies the post type)."
+msgstr "Только встроенные типы записей отображаются выше. Если вы хотите отключить комментарии для других типов записей во всей сети, укажите список пользовательских типов записей, разделяя их запятыми (используйте ярлык, который идентифицирует пользовательский тип записи)."
+
+#: disable-comments.php:3201 views/partials/_disable.php:7
+msgid "Settings"
+msgstr "Настройки"
+
+#. translators: %s: disabled post types.
+#: disable-comments.php:3029
+msgid "Note: The <em>Disable Comments</em> plugin is currently active, and comments are completely disabled on: %s. Many of the settings below will not be applicable for those post types."
+msgstr "Заметка: Плагин <em>Отключение комментариев</em> активирован и комментарии полностью отключены: %s. Настройки ниже неприменимы к этим типам записей."
+
+#: disable-comments.php:2717 disable-comments.php:3073
+#: disable-comments.php:3081
+msgid "Comments are closed."
+msgstr "Обсуждение закрыто."
+
+#. translators: %s: WordPress version no.
+#: disable-comments.php:353
+msgid "Disable Comments requires WordPress version %s or greater."
+msgstr "Для работы плагина требуется WordPress версии %s или выше."
+
+#. Author of the plugin
+#: disable-comments.php
+msgid "WPDeveloper"
+msgstr "WPDeveloper"
+
+#: disable-comments.php:6220
+msgid "All comments have been deleted"
+msgstr "Все комментарии удалены"
+
+#: views/partials/_delete.php:55 views/partials/_disable.php:89
+msgid "Everywhere:"
+msgstr "Везде:"
+
+#: views/partials/_delete.php:79
+msgid "On Certain Post Types:"
+msgstr "Для отдельных типов записей:"
+
+#. Author URI of the plugin
+#: disable-comments.php
+msgid "https://wpdeveloper.com"
+msgstr "https://wpdeveloper.com"
+
+#: views/partials/_delete.php:406
+msgid "No comments are available for deletion."
+msgstr "Нет доступных для удаления комментариев."
+
+#. Plugin Name of the plugin
+#: disable-comments.php disable-comments.php:1693 disable-comments.php:6722
+#: includes/abilities.php:42
+msgid "Disable Comments"
+msgstr "Disable Comments"
+
+#. translators: %s: URL to Disabled Comment settings page.
+#: disable-comments.php:3062
+msgid "The <strong>Disable Comments</strong> plugin is active, but isn't configured to do anything yet. Visit the <a href=\"%s\">configuration page</a> to choose which post types to disable comments on."
+msgstr "Подключаемый плагин <strong>Disable Comments</strong> активен, но еще не настроен. Посетите <a href=\"%s\">страницу конфигурации</a>, чтобы выбрать, для каких типов записи следует отключить комментарии."
+
+#. translators: %s: disabled post types.
+#: disable-comments.php:3029
+msgid ", "
+msgstr ", "

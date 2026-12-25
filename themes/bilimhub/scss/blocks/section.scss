@@ -1,0 +1,67 @@
+.section {
+  padding-block: var(--section-padding, var(--space-section));
+  background-color: var(--color-white);
+
+  &--soft {
+    background-color: var(--color-bg-soft);
+  }
+
+  &--page {
+    --section-padding: var(--space-xl);
+    padding-bottom: var(--space-section);
+    background: var(--gradient-hero), var(--color-white);
+  }
+
+  &__head {
+    max-width: 42rem;
+    margin: 0 auto var(--space-xl);
+    text-align: center;
+
+    &--left {
+      margin-inline: 0;
+      text-align: left;
+
+      .section__title::after {
+        margin-left: 0;
+      }
+    }
+  }
+
+  &__title {
+    font-family: var(--font-heading);
+    font-size: var(--fz-h2);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-heading);
+    letter-spacing: -0.02em;
+    color: var(--color-navy);
+
+    &::after {
+      content: "";
+      display: block;
+      width: 3rem;
+      height: 0.25rem;
+      margin: var(--space-sm) auto 0;
+      border-radius: var(--radius-pill);
+      background: var(--gradient-primary);
+    }
+  }
+
+  &__subtitle {
+    margin-top: var(--space-sm);
+    font-size: var(--fz-lg);
+    color: var(--color-text-muted);
+  }
+}
+
+/* Scroll reveal (enabled only when JS is running) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition-delay: calc(var(--reveal-index, 0) * 60ms);
+
+  &--visible {
+    opacity: 1;
+    transform: none;
+  }
+}

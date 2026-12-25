@@ -1,0 +1,14 @@
+// Build order: settings -> blocks -> sections.
+@import "../settings/fonts";
+@import "../settings/variables";
+@import "../settings/globals";
+@import "../blocks/container";
+@import "../blocks/logo";
+@import "../blocks/button";
+@import "../blocks/section";
+@import "../blocks/card";
+@import "../blocks/lang";
+@import "../sections/header";
+@import "../sections/hero";
+@import "../sections/advantages";
+@import "../sections/footer";
