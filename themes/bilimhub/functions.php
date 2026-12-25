@@ -9,6 +9,7 @@ define( 'BILIMHUB_FONTS', BILIMHUB_ASSETS . 'fonts/' );
 require_once get_template_directory() . '/inc/acf-options.php';
 require_once get_template_directory() . '/inc/cpt-materials.php';
 require_once get_template_directory() . '/inc/acf-home.php';
+require_once get_template_directory() . '/inc/acf-about.php';
 require_once get_template_directory() . '/inc/search.php';
 require_once get_template_directory() . '/inc/seo-and-performance.php';
 
@@ -73,6 +74,31 @@ function bilimhub_scripts(): void {
 				$index_css['uri'],
 				array(),
 				$index_css['version'],
+				'all'
+			);
+		}
+
+		$index_js = bilimhub_get_dist_asset( 'js', 'index' );
+		if ( $index_js ) {
+			wp_enqueue_script(
+				'bilimhub-index',
+				$index_js['uri'],
+				array(),
+				$index_js['version'],
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
+		}
+	} elseif ( is_page_template( 'template-about.php' ) ) {
+		$about_css = bilimhub_get_dist_asset( 'css', 'about' );
+		if ( $about_css ) {
+			wp_enqueue_style(
+				'bilimhub-about',
+				$about_css['uri'],
+				array(),
+				$about_css['version'],
 				'all'
 			);
 		}
