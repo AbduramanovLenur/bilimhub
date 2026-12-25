@@ -30,7 +30,12 @@ function bilimhub_get_option( string $field, bool $localized = true ) {
 function bilimhub_home_url( ?string $lang = null ): string {
 	$lang = $lang ?: bilimhub_get_lang();
 
-	return ( 'uz' === $lang ) ? home_url( '/uz/' ) : home_url( '/' );
+	if ( function_exists( 'pll_home_url' ) ) {
+		return trailingslashit( (string) pll_home_url( $lang ) );
+	}
+
+	$base = untrailingslashit( (string) get_option( 'home' ) );
+	return ( 'uz' === $lang ) ? $base . '/uz/' : $base . '/';
 }
 
 function bilimhub_pluralize( int $count, string $type, ?string $lang = null ): string {
@@ -277,6 +282,38 @@ function bilimhub_register_options_fields(): void {
 					'name'        => 'site_copyright_uz',
 					'type'        => 'text',
 					'placeholder' => '© 2026 BilimHub',
+					'wrapper'     => array( 'width' => '50' ),
+				),
+				array(
+					'key'         => 'field_bh_footer_privacy_label_ru',
+					'label'       => 'Политика конфиденциальности: текст (RU)',
+					'name'        => 'footer_privacy_label_ru',
+					'type'        => 'text',
+					'placeholder' => 'Политика конфиденциальности',
+					'wrapper'     => array( 'width' => '50' ),
+				),
+				array(
+					'key'         => 'field_bh_footer_privacy_label_uz',
+					'label'       => 'Политика конфиденциальности: текст (UZ)',
+					'name'        => 'footer_privacy_label_uz',
+					'type'        => 'text',
+					'placeholder' => 'Maxfiylik siyosati',
+					'wrapper'     => array( 'width' => '50' ),
+				),
+				array(
+					'key'         => 'field_bh_footer_privacy_url_ru',
+					'label'       => 'Политика конфиденциальности: ссылка (RU)',
+					'name'        => 'footer_privacy_url_ru',
+					'type'        => 'text',
+					'placeholder' => '/privacy-policy/',
+					'wrapper'     => array( 'width' => '50' ),
+				),
+				array(
+					'key'         => 'field_bh_footer_privacy_url_uz',
+					'label'       => 'Политика конфиденциальности: ссылка (UZ)',
+					'name'        => 'footer_privacy_url_uz',
+					'type'        => 'text',
+					'placeholder' => '/uz/privacy-policy/',
 					'wrapper'     => array( 'width' => '50' ),
 				),
 				array(

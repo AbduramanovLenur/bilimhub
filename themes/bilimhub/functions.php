@@ -90,6 +90,31 @@ function bilimhub_scripts(): void {
 				)
 			);
 		}
+	} elseif ( is_page_template( 'template-privacy.php' ) ) {
+		$privacy_css = bilimhub_get_dist_asset( 'css', 'privacy' );
+		if ( $privacy_css ) {
+			wp_enqueue_style(
+				'bilimhub-privacy',
+				$privacy_css['uri'],
+				array(),
+				$privacy_css['version'],
+				'all'
+			);
+		}
+
+		$index_js = bilimhub_get_dist_asset( 'js', 'index' );
+		if ( $index_js ) {
+			wp_enqueue_script(
+				'bilimhub-index',
+				$index_js['uri'],
+				array(),
+				$index_js['version'],
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
+		}
 	} elseif ( is_search() ) {
 		$search_css = bilimhub_get_dist_asset( 'css', 'search' );
 		if ( $search_css ) {

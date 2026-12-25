@@ -7,8 +7,10 @@
 
 	$logo_id   = (int) bilimhub_get_option( 'header_logo', false );
 	$logo_url  = $logo_id ? (string) wp_get_attachment_image_url( $logo_id, 'full' ) : BILIMHUB_IMAGES . 'logo.webp';
-	$desc      = (string) bilimhub_get_option( 'footer_desc' );
-	$copyright = (string) bilimhub_get_option( 'site_copyright' );
+	$desc          = (string) bilimhub_get_option( 'footer_desc' );
+	$copyright     = (string) bilimhub_get_option( 'site_copyright' );
+	$privacy_label = (string) bilimhub_get_option( 'footer_privacy_label' );
+	$privacy_url   = (string) bilimhub_get_option( 'footer_privacy_url' );
 
 	$resolve_url = static function ( string $url ) use ( $is_home, $home_url ): string {
 		$url = trim( $url );
@@ -58,8 +60,15 @@
 				</nav>
 			<?php endif; ?>
 		</div>
-		<?php if ( '' !== $copyright ) : ?>
-			<p class="footer__bottom"><?php echo esc_html( $copyright ); ?></p>
+		<?php if ( '' !== $copyright || ( '' !== $privacy_label && '' !== $privacy_url ) ) : ?>
+			<div class="footer__bottom">
+				<?php if ( '' !== $copyright ) : ?>
+					<p><?php echo esc_html( $copyright ); ?></p>
+				<?php endif; ?>
+				<?php if ( '' !== $privacy_label && '' !== $privacy_url ) : ?>
+					<a class="footer__legal" href="<?php echo esc_url( $privacy_url ); ?>"><?php echo esc_html( $privacy_label ); ?></a>
+				<?php endif; ?>
+			</div>
 		<?php endif; ?>
 	</div>
 </footer>
