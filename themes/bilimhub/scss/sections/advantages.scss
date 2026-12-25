@@ -4,4 +4,10 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
     gap: var(--space-lg);
   }
+
+  &__action {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--space-xl);
+  }
 }
